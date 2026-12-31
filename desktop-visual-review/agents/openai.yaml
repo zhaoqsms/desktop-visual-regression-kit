@@ -1,0 +1,4 @@
+interface:
+  display_name: "Desktop visual review"
+  short_description: "Compare same-state desktop screenshots and inspect readability, focus, and layout changes"
+  default_prompt: "Use $desktop-visual-review to review the captured desktop window and compare the relevant visual states."
